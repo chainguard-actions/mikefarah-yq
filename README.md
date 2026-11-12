@@ -14,6 +14,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v4.53.6 | [`v4.53.6`](https://github.com/chainguard-actions/mikefarah-yq/tree/v4.53.6) | [`c14f446`](https://github.com/mikefarah/yq/commit/c14f446382944492701b16c1ddb48bb9dbe683e3) | [`HARDENING.md`](https://github.com/chainguard-actions/mikefarah-yq/blob/v4.53.6/HARDENING.md) |
 | v4.54.1 | [`v4.54.1`](https://github.com/chainguard-actions/mikefarah-yq/tree/v4.54.1) | [`504fc38`](https://github.com/mikefarah/yq/commit/504fc38780cc46be8444ea1b72fb55919fc0bfb0) | [`HARDENING.md`](https://github.com/chainguard-actions/mikefarah-yq/blob/v4.54.1/HARDENING.md) |
 | v4.54.2 | [`v4.54.2`](https://github.com/chainguard-actions/mikefarah-yq/tree/v4.54.2) | [`a433067`](https://github.com/mikefarah/yq/commit/a4330671f17776618660a419ab2531e4f4dc48b6) | [`HARDENING.md`](https://github.com/chainguard-actions/mikefarah-yq/blob/v4.54.2/HARDENING.md) |
+| v4.54.3 | [`v4.54.3`](https://github.com/chainguard-actions/mikefarah-yq/tree/v4.54.3) | [`f2944b8`](https://github.com/mikefarah/yq/commit/f2944b823f84906a127dbd29e4c2a3e60c4e550e) | [`HARDENING.md`](https://github.com/chainguard-actions/mikefarah-yq/blob/v4.54.3/HARDENING.md) |
 | vTestB | [`vTestB`](https://github.com/chainguard-actions/mikefarah-yq/tree/vTestB) | [`8ee6f7d`](https://github.com/mikefarah/yq/commit/8ee6f7dc1a4c429873fe5e65bba79dad9d9b9965) | [`HARDENING.md`](https://github.com/chainguard-actions/mikefarah-yq/blob/vTestB/HARDENING.md) |
 
 ## Privacy
