@@ -6,7 +6,7 @@ echo "::debug::\$cmd: $1"
 # ';', '|', '&&', '$(...)', backticks and variable references in the value are
 # passed through as literal argument text instead of being run by a shell.
 # Fail on an unmatched quote rather than silently dropping arguments.
-printf '%s' "$1" | xargs -r true
+printf '%s' "$1" | xargs -r true >/dev/null
 RESULT=$(printf '%s' "$1" | xargs -r sh -c 'exec "$@"' sh)
 echo "::debug::\$RESULT: $RESULT"
 # updating from 
