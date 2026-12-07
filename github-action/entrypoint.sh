@@ -5,7 +5,7 @@ echo "::debug::\$cmd: $1"
 # shell would) and execute it directly, so shell metacharacters such as
 # ';', '|', '&&', '$(...)' and backticks are passed as literal text.
 # Fail on an unmatched quote instead of silently dropping arguments.
-printf '%s' "$1" | xargs -r true
+printf '%s' "$1" | xargs -r true >/dev/null
 RESULT=$(printf '%s' "$1" | xargs -r sh -c 'exec "$@"' yq-action)
 echo "::debug::\$RESULT: $RESULT"
 # updating from 
